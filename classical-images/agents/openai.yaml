@@ -1,0 +1,4 @@
+interface:
+  display_name: "Classical Images"
+  short_description: "Consistent classical oil-painting image prompts"
+  default_prompt: "Use $classical-images to create a 3:2 classical historical oil-painting image of a solemn mythic scene."
